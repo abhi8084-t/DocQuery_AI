@@ -1,0 +1,19 @@
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines.
+Machine Learning (ML) is a subset of AI that allows systems to learn from data automatically.
+
+Key Concepts:
+1. Supervised Learning: Training with labeled data
+2. Unsupervised Learning: Finding patterns in unlabeled data
+3. Neural Networks: Inspired by the human brain
+4. Deep Learning: Multi-layer neural networks
+
+Applications of AI:
+- Healthcare: Disease diagnosis and drug discovery
+- Finance: Fraud detection and algorithmic trading
+- Transportation: Self-driving vehicles
+- Education: Personalized learning systems
+
+RAG (Retrieval-Augmented Generation) is a technique that combines document retrieval
+with large language models to generate accurate, context-aware answers.

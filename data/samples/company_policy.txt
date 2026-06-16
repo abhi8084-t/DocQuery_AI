@@ -1,0 +1,26 @@
+COMPANY POLICY DOCUMENT
+=======================
+
+1. LEAVE POLICY
+Employees are entitled to 20 days of paid leave per year.
+Sick leave is 10 days per year. Leaves must be applied 2 days in advance.
+
+2. WORK FROM HOME POLICY
+Employees can work from home up to 3 days per week.
+WFH must be approved by the reporting manager.
+Core hours are 10 AM to 4 PM during WFH days.
+
+3. RETURN & REFUND POLICY
+Products can be returned within 30 days of purchase.
+A valid receipt is required for all returns.
+Refunds are processed within 7 business days.
+
+4. DATA PRIVACY POLICY
+All customer data is encrypted using AES-256.
+Data is never sold to third parties.
+Employees must sign NDA before accessing customer data.
+
+5. ARTIFICIAL INTELLIGENCE USAGE
+AI tools can be used to assist work but not replace human judgment.
+All AI-generated content must be reviewed before submission.
+Prohibited: Using AI to generate fake reviews or misleading content.
